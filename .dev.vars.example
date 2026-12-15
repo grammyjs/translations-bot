@@ -1,0 +1,7 @@
+SECRET=replace-with-github-webhook-secret
+CHAT_ID=-1000000000000
+BASE_URL=https://translations-bot.example.workers.dev
+BOT_TOKEN=replace-with-telegram-bot-token
+REPOSITORY_API_URL=https://api.github.com/repos/grammyjs/website/
+REPOSITORY_CLONE_URL=https://github.com/grammyjs/website.git
+PATCH_PUSHER_API_URL=https://patch-pusher.example.com/
